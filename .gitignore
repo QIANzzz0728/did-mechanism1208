@@ -1,0 +1,17 @@
+# 数据文件（体积大，由脚本重建）
+*.dta
+*.xlsx
+*.xls
+*.csv
+!03_结果/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 日志与临时文件
+*.log
+~$*
+.DS_Store
+Thumbs.db
